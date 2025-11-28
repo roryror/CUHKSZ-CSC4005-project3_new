@@ -1,0 +1,18 @@
+# started on Fri Nov 28 08:35:16 2025
+
+
+ Performance counter stats for '../build/src/searching-cpu/searching_array_parallel 8 200000000':
+
+       242,298,859      cache-misses              #   80.735 % of all cache refs    
+           254,409      page-faults                                                 
+    90,971,874,729      cycles                                                      
+    74,625,680,804      instructions              #    0.82  insn per cycle         
+       300,116,280      cache-references                                            
+     2,917,213,396      branch-misses                                               
+
+      30.512970463 seconds time elapsed
+
+      31.058565000 seconds user
+       0.572268000 seconds sys
+
+

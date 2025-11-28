@@ -1,0 +1,4 @@
+Quick Sort Complete!
+Execution Time: 6718 milliseconds
+std::sort Time: 10626 milliseconds
+Pass the sorting result check!

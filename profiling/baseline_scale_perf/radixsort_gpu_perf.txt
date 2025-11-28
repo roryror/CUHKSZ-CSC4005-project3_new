@@ -1,0 +1,18 @@
+# started on Fri Nov 28 08:33:57 2025
+
+
+ Performance counter stats for '../build/src/radixsort-gpu/radixsort 100000000':
+
+       215,941,213      cache-misses              #   75.890 % of all cache refs    
+           994,980      page-faults                                                 
+    49,056,022,233      cycles                                                      
+    40,054,002,944      instructions              #    0.82  insn per cycle         
+       284,545,699      cache-references                                            
+     1,177,837,510      branch-misses                                               
+
+      16.983405047 seconds time elapsed
+
+      15.627849000 seconds user
+       1.367636000 seconds sys
+
+

@@ -1,0 +1,18 @@
+# started on Fri Nov 28 08:33:41 2025
+
+
+ Performance counter stats for '../build/src/quicksort/quicksort 32 100000000':
+
+       182,828,995      cache-misses              #   77.850 % of all cache refs    
+           855,611      page-faults                                                 
+    82,368,837,348      cycles                                                      
+    71,418,173,959      instructions              #    0.87  insn per cycle         
+       234,847,799      cache-references                                            
+     2,325,697,414      branch-misses                                               
+
+      16.764688811 seconds time elapsed
+
+      28.229704000 seconds user
+       1.176571000 seconds sys
+
+

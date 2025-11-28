@@ -1,0 +1,18 @@
+# started on Fri Nov 28 08:36:48 2025
+
+
+ Performance counter stats for '../build/src/searching-gpu/searching_array_gpu 200000000':
+
+       215,866,850      cache-misses              #   79.045 % of all cache refs    
+           261,516      page-faults                                                 
+    86,154,423,160      cycles                                                      
+    66,062,706,181      instructions              #    0.77  insn per cycle         
+       273,093,537      cache-references                                            
+     2,702,354,133      branch-misses                                               
+
+      29.817824243 seconds time elapsed
+
+      29.053137000 seconds user
+       0.747926000 seconds sys
+
+

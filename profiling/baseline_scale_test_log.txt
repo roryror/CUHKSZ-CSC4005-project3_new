@@ -1,0 +1,100 @@
+==========================================
+Baseline Scale Performance Testing
+Data Size: 100M (sorting), 200M (searching)
+==========================================
+
+=== Task 1: Parallel Merge Sort (100M) ===
+Testing: Merge Sort (1 threads)
+Command: ../build/src/mergesort/mergesort 1 100000000
+Results: baseline_scale_results/mergesort_1threads.txt
+Perf: baseline_scale_perf/mergesort_1threads_perf.txt
+
+Testing: Merge Sort (4 threads)
+Command: ../build/src/mergesort/mergesort 4 100000000
+Results: baseline_scale_results/mergesort_4threads.txt
+Perf: baseline_scale_perf/mergesort_4threads_perf.txt
+
+Testing: Merge Sort (8 threads)
+Command: ../build/src/mergesort/mergesort 8 100000000
+Results: baseline_scale_results/mergesort_8threads.txt
+Perf: baseline_scale_perf/mergesort_8threads_perf.txt
+
+Testing: Merge Sort (16 threads)
+Command: ../build/src/mergesort/mergesort 16 100000000
+Results: baseline_scale_results/mergesort_16threads.txt
+Perf: baseline_scale_perf/mergesort_16threads_perf.txt
+
+Testing: Merge Sort (32 threads)
+Command: ../build/src/mergesort/mergesort 32 100000000
+Results: baseline_scale_results/mergesort_32threads.txt
+Perf: baseline_scale_perf/mergesort_32threads_perf.txt
+
+=== Task 2: Parallel Quick Sort (100M) ===
+Testing: Quick Sort (1 threads)
+Command: ../build/src/quicksort/quicksort 1 100000000
+Results: baseline_scale_results/quicksort_1threads.txt
+Perf: baseline_scale_perf/quicksort_1threads_perf.txt
+
+Testing: Quick Sort (4 threads)
+Command: ../build/src/quicksort/quicksort 4 100000000
+Results: baseline_scale_results/quicksort_4threads.txt
+Perf: baseline_scale_perf/quicksort_4threads_perf.txt
+
+Testing: Quick Sort (8 threads)
+Command: ../build/src/quicksort/quicksort 8 100000000
+Results: baseline_scale_results/quicksort_8threads.txt
+Perf: baseline_scale_perf/quicksort_8threads_perf.txt
+
+Testing: Quick Sort (16 threads)
+Command: ../build/src/quicksort/quicksort 16 100000000
+Results: baseline_scale_results/quicksort_16threads.txt
+Perf: baseline_scale_perf/quicksort_16threads_perf.txt
+
+Testing: Quick Sort (32 threads)
+Command: ../build/src/quicksort/quicksort 32 100000000
+Results: baseline_scale_results/quicksort_32threads.txt
+Perf: baseline_scale_perf/quicksort_32threads_perf.txt
+
+=== Task 3: GPU Radix Sort (100M) ===
+Testing: Radix Sort (GPU)
+Command: ../build/src/radixsort-gpu/radixsort 100000000
+Results: baseline_scale_results/radixsort_gpu.txt
+Perf: baseline_scale_perf/radixsort_gpu_perf.txt
+
+=== Task 4: CPU Parallel Binary Search (200M) ===
+Testing: CPU Binary Search (1 threads)
+Command: ../build/src/searching-cpu/searching_array_parallel 1 200000000
+Results: baseline_scale_results/searching_cpu_1threads.txt
+Perf: baseline_scale_perf/searching_cpu_1threads_perf.txt
+
+Testing: CPU Binary Search (4 threads)
+Command: ../build/src/searching-cpu/searching_array_parallel 4 200000000
+Results: baseline_scale_results/searching_cpu_4threads.txt
+Perf: baseline_scale_perf/searching_cpu_4threads_perf.txt
+
+Testing: CPU Binary Search (8 threads)
+Command: ../build/src/searching-cpu/searching_array_parallel 8 200000000
+Results: baseline_scale_results/searching_cpu_8threads.txt
+Perf: baseline_scale_perf/searching_cpu_8threads_perf.txt
+
+Testing: CPU Binary Search (16 threads)
+Command: ../build/src/searching-cpu/searching_array_parallel 16 200000000
+Results: baseline_scale_results/searching_cpu_16threads.txt
+Perf: baseline_scale_perf/searching_cpu_16threads_perf.txt
+
+Testing: CPU Binary Search (32 threads)
+Command: ../build/src/searching-cpu/searching_array_parallel 32 200000000
+Results: baseline_scale_results/searching_cpu_32threads.txt
+Perf: baseline_scale_perf/searching_cpu_32threads_perf.txt
+
+=== Task 5: GPU Parallel Binary Search (200M) ===
+Testing: GPU Binary Search
+Command: ../build/src/searching-gpu/searching_array_gpu 200000000
+Results: baseline_scale_results/searching_gpu.txt
+Perf: baseline_scale_perf/searching_gpu_perf.txt
+
+==========================================
+All baseline scale tests completed!
+Results saved in: baseline_scale_results/
+Perf data saved in: baseline_scale_perf/
+==========================================

@@ -1,0 +1,18 @@
+# started on Fri Nov 28 08:30:36 2025
+
+
+ Performance counter stats for '../build/src/mergesort/mergesort 1 100000000':
+
+       244,965,361      cache-misses              #   67.090 % of all cache refs    
+           902,754      page-faults                                                 
+    88,673,675,382      cycles                                                      
+    87,587,240,380      instructions              #    0.99  insn per cycle         
+       365,131,264      cache-references                                            
+     2,412,613,020      branch-misses                                               
+
+      30.694199821 seconds time elapsed
+
+      28.811904000 seconds user
+       1.879993000 seconds sys
+
+

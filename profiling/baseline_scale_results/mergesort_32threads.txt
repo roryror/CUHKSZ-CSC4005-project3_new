@@ -1,0 +1,4 @@
+Merge Sort Complete!
+Execution Time: 1827 milliseconds
+std::sort Time: 10847 milliseconds
+Pass the sorting result check!
